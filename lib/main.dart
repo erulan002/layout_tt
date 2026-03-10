@@ -22,14 +22,9 @@ class MyHomePage extends StatelessWidget {
       backgroundColor: const Color(0xffF3F3F3),
       appBar: AppBar(
         backgroundColor: const Color(0xffFFFFFF),
-        surfaceTintColor: const Color(0xffFFFFFF),
-        elevation: 0,
-        scrolledUnderElevation: 0,
         leading: IconButton(
           onPressed: () {},
           icon: const Icon(Icons.arrow_back_ios_new, size: 20),
-          padding: EdgeInsets.zero,
-          constraints: const BoxConstraints(),
         ),
       ),
       body: CustomScrollView(
@@ -60,7 +55,6 @@ class MyHomePage extends StatelessWidget {
               ],
             ),
           ),
-
           const SliverToBoxAdapter(child: SizedBox(height: 500)),
         ],
       ),
@@ -144,8 +138,9 @@ class FirstBlock extends StatelessWidget {
             const SizedBox(width: 6),
             _buildMainStars(),
             const Spacer(),
-            GestureDetector(
-              onTap: () {},
+            TextButton(
+              onPressed: () {},
+
               child: const Text(
                 'Оставить отзыв',
                 style: TextStyle(
